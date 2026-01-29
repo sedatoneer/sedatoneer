@@ -29,14 +29,8 @@ Firm believer in lifelong learning, teamwork, and integrity
 
 ---
 
-## GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sedatoneer&layout=compact&theme=radical" height="180px"/>
-
----
-
 ## Let's Connect
 
 - [LinkedIn](https://www.linkedin.com/in/sedat-%C3%B6ner-672500243/)
 - [Instagram](https://www.instagram.com/sedatoneer/)
-- 📧 Mail: **sedatoneer@gmail.com**
+- Mail: **sedatoneer@gmail.com**
