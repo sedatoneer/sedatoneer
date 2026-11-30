@@ -1,6 +1,6 @@
 Hey, I'm Sedat
 
-2nd year Computer Engineering student @ Düzce University  
+3nd year Computer Engineering student @ Düzce University  
 Passionate about **AI**, **Cybersecurity**, **VR**, **Data Science**, and **Software Development**  
 I learn by building, solving real problems, and exploring new technologies  
 Open to collaboration, open-source contributions, and innovative projects  
