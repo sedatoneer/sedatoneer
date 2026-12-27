@@ -2,7 +2,7 @@
 
 I'm a third-year Computer Engineering student at Düzce University in Turkey. I mostly write backend services in Python and TypeScript, and I like testing the part that breaks.
 
-Since March 2026 I have been building [qüp](https://qupsoft.com) with two other people. Cafes, restaurants and shops use it for QR menus, table ordering and customer loyalty. I work on the FastAPI backend, the PostgreSQL schema and the React admin panel.
+Since March 2026 I have been building [qüp](https://qupsoft.com) in a small team. Cafes, restaurants and shops use it for QR menus, table ordering and customer loyalty. I work on the FastAPI backend, the PostgreSQL schema and the React admin panel.
 
 In the summer of 2026 I was an intern at an aerospace company, where I wrote simulation and test software in Python.
 
