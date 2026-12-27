@@ -1,36 +1,21 @@
-Hey, I'm Sedat
+# Sedat Öner
 
-3nd year Computer Engineering student @ Düzce University  
-Passionate about **AI**, **Cybersecurity**, **VR**, **Data Science**, and **Software Development**  
-I learn by building, solving real problems, and exploring new technologies  
-Open to collaboration, open-source contributions, and innovative projects  
-Still exploring — but always moving forward  
-Firm believer in lifelong learning, teamwork, and integrity  
+I'm a third-year Computer Engineering student at Düzce University in Turkey. I mostly write backend services in Python and TypeScript, and I like testing the part that breaks.
 
----
+Since March 2026 I have been building [qüp](https://qupsoft.com) with two other people. Cafes, restaurants and shops use it for QR menus, table ordering and customer loyalty. I work on the FastAPI backend, the PostgreSQL schema and the React admin panel.
 
-## Technologies & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-222222?style=for-the-badge&logo=python&logoColor=green)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
+In the summer of 2026 I was an intern at an aerospace company, where I wrote simulation and test software in Python.
 
 ## Projects
 
-- [Equaliter](https://github.com/sedatoneer/equaliter) — Hand tracking audio controller with MediaPipe & Pygame
-- [Remote TV with WhatsApp](https://github.com/sedatoneer/whatsapp-remote) — Mi Box Controller with WhatsApp
+**[AutoHeal](https://github.com/sedatoneer/AutoHeal)** (TypeScript) repairs broken Playwright tests with a language model. It reruns the test after every patch and rejects patches that delete assertions or skip the test.
 
----
+**[IRONBIRD](https://github.com/sedatoneer/ironbird)** (Python) is a software test bench for an aircraft attitude system. It breaks sensors on purpose and measures how long the monitor takes to notice and whether it blames the right one.
 
-## Let's Connect
+**[NAC system](https://github.com/sedatoneer/nac-system)** (Python, FreeRADIUS, Redis, Docker) decides which devices may join a network and which VLAN they get.
 
-- [LinkedIn](https://www.linkedin.com/in/sedat-%C3%B6ner-672500243/)
-- [Instagram](https://www.instagram.com/sedatoneer/)
-- Mail: **sedatoneer@gmail.com**
+**[EKAP reader](https://github.com/sedatoneer/ekap)** (Python) collects documents from Turkey's public procurement site and turns the Word files into one Excel report.
+
+## Contact
+
+[sedatoneer@gmail.com](mailto:sedatoneer@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sedatoneer) · [sedatoneer.com](https://www.sedatoneer.com)
